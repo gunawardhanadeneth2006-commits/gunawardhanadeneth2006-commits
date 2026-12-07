@@ -1,15 +1,7 @@
-<div align="center">
-
 # Hi there, I'm A.G. Deneth Mihiranga 👋
-### AI/ML Engineer • Front-End Systems Architect • Published Tech Author
+**AI/ML Engineer • Front-End Systems Architect • Published Tech Author**
 
-[![Portfolio](https://shields.io)](https://vercel.app)
-[![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Hashnode](https://shields.io)](https://hashnode.com)
-[![Dev.to](https://shields.io)](https://dev.to)
-[![Medium](https://shields.io)](https://medium.com)
-
-</div>
+🌐 **[Portfolio](https://vercel.app)** &nbsp;|&nbsp; 💼 **[LinkedIn](https://linkedin.com)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com)** &nbsp;|&nbsp; 💻 **[Dev.to](https://dev.to)** &nbsp;|&nbsp; 📖 **[Medium](https://medium.com)**
 
 ---
 
@@ -37,20 +29,6 @@ I am an **AI/ML Specialist** and **Front-End Systems Developer** based in Sri La
 
 ---
 
-### ⚡ Tech Stack & Languages
-<p align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="JavaScript" />
-  <img src="https://shields.io" alt="HTML5" />
-  <img src="https://shields.io" alt="CSS3" />
-  <img src="https://shields.io" alt="Machine Learning" />
-  <img src="https://shields.io" alt="WebAssembly" />
-</p>
-
----
-
-### 📊 Live GitHub Analytics
-<div align="center">
-  <img src="https://vercel.app" alt="Deneth's GitHub Stats" />
-  <img src="https://vercel.app" alt="Top Languages" />
-</div>
+### ⚡ Core Technical Stack
+* **Languages & AI:** `Python` • `JavaScript (ES6+)` • `Machine Learning` • `LLM Forensics` • `Prompt Engineering`
+* **Web & Security:** `HTML5` • `CSS3` • `WebAssembly (WASM)` • `WebGPU` • `Web Crypto API (AES-256-GCM)`
