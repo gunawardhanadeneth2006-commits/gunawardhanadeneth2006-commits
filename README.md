@@ -15,10 +15,33 @@ I am an **AI/ML Specialist** and **Front-End Systems Developer** based in Sri La
 ---
 
 ### 📚 Published Books & Engineering Manuals
-| Book Title | Core Focus | Status & Access |
-| :--- | :--- | :--- |
-| **📘 The Silicon Mind (First Master Edition)** | *34 Chapters • LLM Hallucinations, Softmax Forensics, RLHF Sycophancy & Zero-Trust AI* | **[Get on Leanpub](https://leanpub.com)** |
-| **📗 The Beginner's Blueprint to Artificial Intelligence** | *Machine Learning, 4-Pillar Prompt Engineering & Copy-Ready Python Gemini Apps* | **Available on Kobo & Gumroad** |
+
+> 🟡 **FIRST MASTER EDITION • COMING SOON (DECEMBER 2026)** &nbsp;|&nbsp; 📘 **200-Page Architectural Monograph**
+>
+> #### 📘 The Silicon Mind: How AI Really Thinks, Confidently Hallucinates & Quietly Hacks Human Psychology
+> *Written & Illustrated by **A.G. Deneth Mihiranga***
+>
+> *"Why does a brilliant AI invent fake court cases with 100% confidence—and how are hidden algorithms quietly rewiring your focus and dopamine?"*
+>
+> No complex calculus. No dry textbooks. Discover the true psychology and secret mechanics behind Large Language Models through gripping real-world stories, custom SVG diagrams, Python forensic kernels, and Zero-Trust cryptography blueprints.
+>
+> **RELEASE STATUS:**  
+> ⏳ **First Master Edition Launching December 2026** *(Releasing on Leanpub, Amazon KDP & Rakuten Kobo)*
+
+---
+
+> 🟢 **AVAILABLE NOW ON GUMROAD & KOBO** &nbsp;|&nbsp; 🟡 **$2.99 Illustrated Engineering Edition**
+>
+> #### 📗 The Beginner's Blueprint to Artificial Intelligence (Ultra Edition)
+> *Written & Illustrated by **A.G. Deneth Mihiranga***
+>
+> *"Stop merely using AI as a black-box chat screen—discover the hidden architectural blueprint of how it actually works and build real Python AI apps from scratch."*
+>
+> Bridging clear visual intuition with copy-paste ready Python code, this handbook covers Machine Learning fundamentals, the 4-Pillar Prompt Engineering formula, Privacy-First client-side AI architecture, and step-by-step projects including a Smart ATS Resume Analyzer and Google Gemini API integration.
+>
+> **GET YOUR INSTANT COPY NOW:**  
+> 👉 **[Buy on Gumroad ↗](https://gumroad.com)** &nbsp;|&nbsp; **[Buy on Rakuten Kobo ↗](https://kobo.com)**
+
 
 ---
 
