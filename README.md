@@ -1,7 +1,7 @@
 # Hi there, I'm A.G. Deneth Mihiranga 👋
 **AI/ML Engineer • Front-End Systems Architect • Published Tech Author**
 
-🌐 **[Portfolio 02](https://deneth-portfolio.vercel.app/ )** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode]([https://hashnode.com](https://hashnode.com/@agdenethmihiranga))** &nbsp;|&nbsp; 💻 **[Dev.to]([https://dev.to](https://dev.to/agdenethmihiranga))** &nbsp;|&nbsp; 📖 **[Medium]([https://medium.com](https://medium.com/@gunawardhanadeneth2006))**&nbsp;|&nbsp; 🌐 **[Portfolio](https://sites.google.com/view/agdenethmihiranga/)
+🌐 **[Portfolio 02](https://deneth-portfolio.vercel.app/ )** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga))** &nbsp;|&nbsp; 💻 **[Dev.to](https://dev.to/agdenethmihiranga))** &nbsp;|&nbsp; 📖 **[Medium](https://medium.com/@gunawardhanadeneth2006))**&nbsp;|&nbsp; 🌐 **[Portfolio](https://sites.google.com/view/agdenethmihiranga/)
 
 ---
 
