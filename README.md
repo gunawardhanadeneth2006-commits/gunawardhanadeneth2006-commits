@@ -1,11 +1,51 @@
-# Hi there, I'm A.G.Deneth Mihiranga 👋
+<div align="center">
 
-### AI/ML Engineer & Front-End Web Developer from Sri Lanka 🇱🇰
+# Hi there, I'm A.G. Deneth Mihiranga 👋
+### AI/ML Engineer • Front-End Systems Architect • Published Tech Author
 
-- 🎓 **Certifications:** Harvard (CS50x), University of Moratuwa (UoM), and SLIIT
-- 💻 **Skills:** Python, Machine Learning Pipelines, HTML, CSS, JavaScript, Responsive Web Design
-- 🌐 **Portfolio Website:** [A.G. Deneth Mihiranga Portfolio](https://sites.google.com/view/agdenethmihiranga/)
-- 💼 **LinkedIn:** [Connect with me on LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)
-- 📫 **Email:** gunawardhanadeneth2006@gmail.com
-- 🌐 Portfolio Website 02:[A.G. Deneth Mihiranga Portfolio](https://deneth-portfolio.vercel.app/ )
-- 📄 Official Developer Gist & Gallery:[Connect with me on GitHubGist](https://gist.github.com/gunawardhanadeneth2006-commits/04add051b2ca09139593c8431e50955a )
+[![Portfolio](https://shields.io)](https://vercel.app)
+[![LinkedIn](https://shields.io)](https://linkedin.com)
+[![Medium](https://shields.io)](https://medium.com)
+[![Hashnode](https://shields.io)](https://hashnode.com)
+[![Dev.to](https://shields.io)](https://dev.to)
+
+</div>
+
+---
+
+### 🚀 About Me & Engineering Focus
+I am an **AI/ML Specialist** and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
+
+* 🎓 **Verified Credentials:** **Harvard University (CS50x)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
+* 🛡️ **Flagship Project:** Creator of **[AegisVault Pro](https://vercel.app)** — an offline-capable, zero-server browser suite featuring client-side AI OCR and `AES-256-GCM` cryptographic security.
+* 📫 **Direct Contact:** `gunawardhanadeneth2006@gmail.com`
+
+---
+
+### 📚 Published Books & Engineering Manuals
+| Book Title | Core Focus | Status & Access |
+| :--- | :--- | :--- |
+| **📘 The Silicon Mind (First Master Edition)** | *34 Chapters • LLM Hallucinations, Softmax Forensics, RLHF Sycophancy & Zero-Trust AI* | **[Get on Leanpub](https://leanpub.com)** |
+| **📗 The Beginner's Blueprint to Artificial Intelligence** | *Machine Learning, 4-Pillar Prompt Engineering & Copy-Ready Python Gemini Apps* | **Available on Kobo & Gumroad** |
+
+---
+
+### 🛠️ Featured Open-Source Repositories
+* 🔐 **[AegisVault Pro](https://github.com):** Zero-trust client-side privacy suite with WebAssembly AI & cryptographic vaults.
+* 🧠 **[From Zero to Silicon](https://github.com):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
+* 📄 **[Smart Resume Analyzer](https://github.com):** AI/NLP Resume & Job Match Analyzer web application.
+
+---
+
+### ⚡ Tech Stack & Languages
+![Python](https://shields.io)
+![JavaScript](https://shields.io)
+![HTML5](https://shields.io)
+![CSS3](https://shields.io)
+![Machine Learning](https://shields.io)
+![WebGPU](https://shields.io)
+
+<div align="center">
+  <img src="https://vercel.app" alt="Deneth's GitHub Stats" />
+</div>
+
