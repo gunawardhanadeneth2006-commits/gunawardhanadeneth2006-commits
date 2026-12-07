@@ -5,9 +5,9 @@
 
 [![Portfolio](https://shields.io)](https://vercel.app)
 [![LinkedIn](https://shields.io)](https://linkedin.com)
-[![Medium](https://shields.io)](https://medium.com)
 [![Hashnode](https://shields.io)](https://hashnode.com)
 [![Dev.to](https://shields.io)](https://dev.to)
+[![Medium](https://shields.io)](https://medium.com)
 
 </div>
 
@@ -38,14 +38,19 @@ I am an **AI/ML Specialist** and **Front-End Systems Developer** based in Sri La
 ---
 
 ### ⚡ Tech Stack & Languages
-![Python](https://shields.io)
-![JavaScript](https://shields.io)
-![HTML5](https://shields.io)
-![CSS3](https://shields.io)
-![Machine Learning](https://shields.io)
-![WebGPU](https://shields.io)
+<p align="left">
+  <img src="https://shields.io" alt="Python" />
+  <img src="https://shields.io" alt="JavaScript" />
+  <img src="https://shields.io" alt="HTML5" />
+  <img src="https://shields.io" alt="CSS3" />
+  <img src="https://shields.io" alt="Machine Learning" />
+  <img src="https://shields.io" alt="WebAssembly" />
+</p>
 
+---
+
+### 📊 Live GitHub Analytics
 <div align="center">
   <img src="https://vercel.app" alt="Deneth's GitHub Stats" />
+  <img src="https://vercel.app" alt="Top Languages" />
 </div>
-
