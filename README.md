@@ -1,12 +1,12 @@
 # Hi there, I'm A.G. Deneth Mihiranga 👋
-**AI/ML Engineer • Front-End Systems Architect • Published Tech Author**
+**AI/ML Engineer • Front-End Systems Architect •  Bioinformatics Software Developer • Published Tech Author**
 
 🌐 **[Portfolio 02](https://deneth-portfolio.vercel.app/ )** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga))** &nbsp;|&nbsp; 💻 **[Dev.to](https://dev.to/agdenethmihiranga))** &nbsp;|&nbsp; 📖 **[Medium](https://medium.com/@gunawardhanadeneth2006))**&nbsp;|&nbsp; 🌐 **[Portfolio](https://sites.google.com/view/agdenethmihiranga/)
 
 ---
 
 ### 🚀 About Me & Engineering Focus
-I am an **AI/ML Specialist** and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
+I am an **AI/ML Specialist**,** Bioinformatics Software Developer** and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
 
 * 🎓 **Verified Credentials:** **Harvard University (CS50x)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
 * 🛡️ **Flagship Project:** Creator of **[AegisVault Pro](https://vercel.app)** — an offline-capable, zero-server browser suite featuring client-side AI OCR and `AES-256-GCM` cryptographic security.
