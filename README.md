@@ -14,13 +14,16 @@
 
 
 ### 🚀 About Me & Engineering Focus
-I am an **AI/ML Specialist**, Bioinformatics Software Developer and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
+I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer**, and **Technical Author** based in Galle, Sri Lanka 🇱🇰. Preparing to pursue an undergraduate degree in Biomatics, I engineer **Zero-Knowledge, Privacy-First AI & Computational Biology workstations** that execute 100% locally in browser volatile memory (RAM) with **0 bytes** leaked to cloud servers.
 
 * 🎓 **Verified Credentials:** **Harvard University (CS50x)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
-* 🛡️ **Flagship Project:** Creator of **[AegisVault Pro](https://vercel.app)** — an offline-capable, zero-server browser suite featuring client-side AI OCR and `AES-256-GCM` cryptographic security.
-* 📫 **Direct Contact:** `gunawardhanadeneth2006@gmail.com`
+* 🧬 **Flagship Biomatics Workstation:** Creator of **[BioHelix Genesis Studio (v4.5)](https://biohelix-genesis-studio-yn3o.vercel.app)** — a 100% client-side pairwise genomic aligner (Needleman-Wunsch / Smith-Waterman), 64-codon proteomics engine, and `AES-256-GCM` lab vault *(Submitted to JOSS & archived on CERN Zenodo: `10.5281/zenodo.25052386`)*.
+* 🛡️ **Flagship Privacy & Security Suite:** Creator of **[AegisVault Pro (v5.0)](https://aegisvault-pro.vercel.app)** — an offline-capable, zero-server browser suite featuring bilingual OCR, A4 PDF Studio, CSPRNG password generation, and `AES-256-GCM` cryptographic security *(CERN Zenodo DOI: `10.5281/zenodo.25052468`)*.
+* 🔬 **AI Safety & Scientific Auditing:** Author of *"The Silicon Mind"* (200-page monograph audited by **Academia.edu Co-Scientist AI** against 7 primary AI papers and converted into a 300-sample behavioral LLM evaluation benchmark).
+* ✉️ **Direct Contact:** `gunawardhanadeneth2006@gmail.com`
 
 ---
+
 
 ### 📚 Published Books & Engineering Manuals
 
