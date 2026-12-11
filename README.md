@@ -68,5 +68,9 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 
 
 ### ⚡ Core Technical Stack
-* **Languages & AI:** `Python` • `JavaScript (ES6+)` • `Machine Learning` • `LLM Forensics` • `Prompt Engineering`
-* **Web & Security:** `HTML5` • `CSS3` • `WebAssembly (WASM)` • `WebGPU` • `Web Crypto API (AES-256-GCM)`
+
+* 🧠 **Languages & AI:** `Python` • `JavaScript (ES6+)` • `Machine Learning` • `LLM Forensics` • `Prompt Engineering` • `Transformer Inference`
+* 🧬 **Bioinformatics & Biomatics:** `Needleman-Wunsch` • `Smith-Waterman` • `64-Codon Proteomics` • `K-mer Vector Math` • `Shannon Entropy`
+* 🛡️ **Web, Graphics & Security:** `HTML5 Canvas` • `CSS3 / Tailwind` • `WebAssembly (WASM)` • `WebGPU` • `Web Crypto API (AES-256-GCM)` • `PBKDF2`
+* 🔬 **Research & DevOps:** `GitHub Actions CI` • `BibTeX / LaTeX` • `JSON-LD Schema` • `CERN Zenodo Archival` • `Zero-Knowledge Edge Architecture`
+
