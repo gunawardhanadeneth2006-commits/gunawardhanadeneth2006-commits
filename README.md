@@ -57,11 +57,15 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 ---
 
 ### 🛠️ Featured Open-Source Repositories
-* 🔐 **[AegisVault Pro](https://github.com):** Zero-trust client-side privacy suite with WebAssembly AI & cryptographic vaults.
-* 🧠 **[From Zero to Silicon](https://github.com):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
-* 📄 **[Smart Resume Analyzer](https://github.com):** AI/NLP Resume & Job Match Analyzer web application.
+
+* 🧬 **[BioHelix Genesis Studio (v4.5)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio):** 100% client-side, zero-server computational biology workstation featuring Needleman-Wunsch & Smith-Waterman alignment, 64-codon proteomics, $N=100$ clinical validation, and `AES-256-GCM` lab vault *(JOSS Submitted • CERN DOI: `10.5281/zenodo.25052386`)*.
+* 🔐 **[AegisVault Pro (v5.0)](https://github.com/gunawardhanadeneth2006-commits/aegisvault-pro):** Zero-trust client-side privacy suite with bilingual OCR, A4 PDF Studio, CSPRNG password generation, and `AES-256-GCM` cryptographic vaults *(CERN DOI: `10.5281/zenodo.25052468`)*.
+* 🧠 **[From Zero to Silicon](https://github.com/gunawardhanadeneth2006-commits/from-zero-to-silicon):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
+* 📄 **[Smart Resume Analyzer](https://github.com/gunawardhanadeneth2006-commits/smart-resume-analyzer):** AI/NLP Resume & Job Match Analyzer web application engineered for intelligent ATS scoring and candidate insights.
+* 🌐 **[Official Developer & Researcher Portfolio](https://github.com/gunawardhanadeneth2006-commits/deneth-portfolio):** Glassmorphism showcase featuring verified ORCID (`0009-0000-5356-0835`), CERN Zenodo DOIs, JOSS manuscript links, and `JSON-LD` Knowledge Graph schema.
 
 ---
+
 
 ### ⚡ Core Technical Stack
 * **Languages & AI:** `Python` • `JavaScript (ES6+)` • `Machine Learning` • `LLM Forensics` • `Prompt Engineering`
