@@ -1,9 +1,17 @@
 # Hi there, I'm A.G. Deneth Mihiranga 👋
-**AI/ML Engineer • Front-End Systems Architect •  Bioinformatics Software Developer • Published Tech Author**
+**AI/ML Engineer • Front-End Web & Bioinformatics Software Developer • Technical Author**
 
-🌐 **[Portfolio 02](https://deneth-portfolio.vercel.app/ )** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga))** &nbsp;|&nbsp; 💻 **[Dev.to](https://dev.to/agdenethmihiranga))** &nbsp;|&nbsp; 📖 **[Medium](https://medium.com/@gunawardhanadeneth2006))**&nbsp;|&nbsp; 🌐 **[Portfolio](https://sites.google.com/view/agdenethmihiranga/)
+[![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5356--0835-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5356-0835)
+[![BioHelix DOI](https://img.shields.io/badge/BioHelix_DOI-10.5281%2Fzenodo.25052386-007ec6?style=for-the-badge)](https://doi.org/10.5281/zenodo.25052386)
+[![AegisVault DOI](https://img.shields.io/badge/AegisVault_DOI-10.5281%2Fzenodo.25052468-0891b2?style=for-the-badge)](https://doi.org/10.5281/zenodo.25052468)
+[![Book DOI](https://img.shields.io/badge/Book_DOI-10.5281%2Fzenodo.19453852-d97706?style=for-the-badge)](https://doi.org/10.5281/zenodo.19453852)
+[![JOSS](https://img.shields.io/badge/JOSS-Peer_Review_Submitted-10b981?style=for-the-badge)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio/blob/main/paper.md)
+[![Product Hunt](https://img.shields.io/badge/Product_Hunt-Featured_Launch-ff6154?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/posts/biohelix-genesis-studio)
+
+🌐 **[Official Portfolio](https://deneth-portfolio.vercel.app/)** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga)** &nbsp;|&nbsp; 👩‍💻 **[Dev.to](https://dev.to/agdenethmihiranga)** &nbsp;|&nbsp; 📝 **[Medium](https://medium.com/@gunawardhanadeneth2006)** &nbsp;|&nbsp; 🎓 **[Academia.edu](https://www.academia.edu)**
 
 ---
+
 
 ### 🚀 About Me & Engineering Focus
 I am an **AI/ML Specialist**, Bioinformatics Software Developer and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
