@@ -6,7 +6,7 @@
 ---
 
 ### 🚀 About Me & Engineering Focus
-I am an **AI/ML Specialist**,** Bioinformatics Software Developer** and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
+I am an **AI/ML Specialist**, Bioinformatics Software Developer and **Front-End Systems Developer** based in Sri Lanka 🇱🇰, dedicated to building **Zero-Knowledge, Privacy-First AI architectures** that execute 100% locally in browser RAM without leaking user data to cloud servers.
 
 * 🎓 **Verified Credentials:** **Harvard University (CS50x)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
 * 🛡️ **Flagship Project:** Creator of **[AegisVault Pro](https://vercel.app)** — an offline-capable, zero-server browser suite featuring client-side AI OCR and `AES-256-GCM` cryptographic security.
