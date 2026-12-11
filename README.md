@@ -7,6 +7,8 @@
 [![Book DOI](https://img.shields.io/badge/Book_DOI-10.5281%2Fzenodo.19453852-d97706?style=for-the-badge)](https://doi.org/10.5281/zenodo.19453852)
 [![JOSS](https://img.shields.io/badge/JOSS-Peer_Review_Submitted-10b981?style=for-the-badge)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio/blob/main/paper.md)
 [![Product Hunt](https://img.shields.io/badge/Product_Hunt-Featured_Launch-ff6154?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/posts/biohelix-genesis-studio)
+[![SynthHelix-Q DOI](https://img.shields.io/badge/SynthHelix--Q_DOI-10.5281%2Fzenodo.25105931-8b5cf6?style=for-the-badge)](https://doi.org/10.5281/zenodo.25105931)
+
 
 🌐 **[Official Portfolio](https://deneth-portfolio.vercel.app/)** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga)** &nbsp;|&nbsp; 👩‍💻 **[Dev.to](https://dev.to/agdenethmihiranga)** &nbsp;|&nbsp; 📝 **[Medium](https://medium.com/@gunawardhanadeneth2006)** &nbsp;|&nbsp; 🎓 **[Academia.edu](https://www.academia.edu/183315706/The_Silicon_Mind_How_AI_Really_Thinks_Confidently_Hallucinates_and_Quietly_Hacks_Human_Psychology_Executive_Preview_?sm=b&rhid=44581032505)**
 
