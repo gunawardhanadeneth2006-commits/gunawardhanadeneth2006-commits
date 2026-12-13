@@ -70,7 +70,7 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 * 📄 **[Smart Resume Analyzer](https://github.com/gunawardhanadeneth2006-commits/smart-resume-analyzer):** AI/NLP Resume & Job Match Analyzer web application engineered for intelligent ATS scoring and candidate insights.
 * 🌐 **[Official Developer & Researcher Portfolio](https://github.com/gunawardhanadeneth2006-commits/deneth-portfolio):** Glassmorphism showcase featuring verified ORCID (`0009-0000-5356-0835`), CERN Zenodo DOIs, JOSS manuscript links, and `JSON-LD` Knowledge Graph schema.
 * 🤗 [Hugging Face](https://huggingface.co/agdenethmihiranga)
-* 🔬 [Zenodo Paper](https://doi.org/10.5281/zenodo.25163726)
+* 🔬 [Zenodo Paper]([https://doi.org/10.5281/zenodo.25163726](https://img.shields.io/badge/RESEARCH_PAPER_DOI-10.5281%2FZENODO.25158728-0ea5e9?style=for-the-badge)
 
 
 
