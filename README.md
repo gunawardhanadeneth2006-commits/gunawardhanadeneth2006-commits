@@ -69,7 +69,8 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 * 🧠 **[From Zero to Silicon](https://github.com/gunawardhanadeneth2006-commits/from-zero-to-silicon):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
 * 📄 **[Smart Resume Analyzer](https://github.com/gunawardhanadeneth2006-commits/smart-resume-analyzer):** AI/NLP Resume & Job Match Analyzer web application engineered for intelligent ATS scoring and candidate insights.
 * 🌐 **[Official Developer & Researcher Portfolio](https://github.com/gunawardhanadeneth2006-commits/deneth-portfolio):** Glassmorphism showcase featuring verified ORCID (`0009-0000-5356-0835`), CERN Zenodo DOIs, JOSS manuscript links, and `JSON-LD` Knowledge Graph schema.
-* [🤗 Hugging Face](https://huggingface.co/agdenethmihiranga) | [🔬 Zenodo Paper](https://doi.org/10.5281/zenodo.25163726)
+* 🤗 [Hugging Face](https://huggingface.co/agdenethmihiranga)
+* 🔬 [Zenodo Paper](https://doi.org/10.5281/zenodo.25163726)
 
 
 
