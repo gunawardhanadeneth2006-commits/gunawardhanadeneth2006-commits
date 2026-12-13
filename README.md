@@ -8,6 +8,10 @@
 [![JOSS](https://img.shields.io/badge/JOSS-Peer_Review_Submitted-10b981?style=for-the-badge)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio/blob/main/paper.md)
 [![Product Hunt](https://img.shields.io/badge/Product_Hunt-Featured_Launch-ff6154?style=for-the-badge&logo=producthunt&logoColor=white)](https://www.producthunt.com/posts/biohelix-genesis-studio)
 [![SynthHelix-Q DOI](https://img.shields.io/badge/SynthHelix--Q_DOI-10.5281%2Fzenodo.25105931-8b5cf6?style=for-the-badge)](https://doi.org/10.5281/zenodo.25105931)
+[![Research Paper DOI](https://img.shields.io/badge/RESEARCH_PAPER_DOI-10.5281%2FZENODO.25163726-0ea5e9?style=for-the-badge)](https://doi.org/10.5281/zenodo.25163726)
+[![Hugging Face](https://img.shields.io/badge/HUGGING_FACE-AGDENETHMIHIRANGA-ffcc00?style=for-the-badge&logo=huggingface&logoColor=black)](https://huggingface.co/agdenethmihiranga)
+
+
 
 
 🌐 **[Official Portfolio](https://deneth-portfolio.vercel.app/)** &nbsp;|&nbsp; 💼 **[LinkedIn](https://www.linkedin.com/in/a-g-deneth-mihiranga/)** &nbsp;|&nbsp; ✍️ **[Hashnode](https://hashnode.com/@agdenethmihiranga)** &nbsp;|&nbsp; 👩‍💻 **[Dev.to](https://dev.to/agdenethmihiranga)** &nbsp;|&nbsp; 📝 **[Medium](https://medium.com/@gunawardhanadeneth2006)** &nbsp;|&nbsp; 🎓 **[Academia.edu](https://www.academia.edu/183315706/The_Silicon_Mind_How_AI_Really_Thinks_Confidently_Hallucinates_and_Quietly_Hacks_Human_Psychology_Executive_Preview_?sm=b&rhid=44581032505)**
@@ -65,6 +69,9 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 * 🧠 **[From Zero to Silicon](https://github.com/gunawardhanadeneth2006-commits/from-zero-to-silicon):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
 * 📄 **[Smart Resume Analyzer](https://github.com/gunawardhanadeneth2006-commits/smart-resume-analyzer):** AI/NLP Resume & Job Match Analyzer web application engineered for intelligent ATS scoring and candidate insights.
 * 🌐 **[Official Developer & Researcher Portfolio](https://github.com/gunawardhanadeneth2006-commits/deneth-portfolio):** Glassmorphism showcase featuring verified ORCID (`0009-0000-5356-0835`), CERN Zenodo DOIs, JOSS manuscript links, and `JSON-LD` Knowledge Graph schema.
+* [🤗 Hugging Face](https://huggingface.co/agdenethmihiranga) | [🔬 Zenodo Paper](https://doi.org/10.5281/zenodo.25163726)
+
+
 
 ---
 
