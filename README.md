@@ -67,6 +67,8 @@ I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer*
 ### 🛠️ Featured Open-Source Repositories
 
 * 🧬 **[BioHelix Genesis Studio (v4.5)](https://github.com/gunawardhanadeneth2006-commits/biohelix-genesis-studio):** 100% client-side, zero-server computational biology workstation featuring Needleman-Wunsch & Smith-Waterman alignment, 64-codon proteomics, $N=100$ clinical validation, and `AES-256-GCM` lab vault *(JOSS Submitted • CERN DOI: `10.5281/zenodo.25052386`)*.
+* 🧬 **[SynthHelix-Q (v1.0) & PyPI SDK](https://github.com):** Zero-server DNA digital data storage codec, 3D 5mC epigenetic neural simulator, and 512-bit SHA3-512 bio-entropy key derivation engine (`pip install synthhelix-q` on **[PyPI](https://pypi.org)**) *(CERN Zenodo DOI: `10.5281/zenodo.25105931` | SSRN ID: `7830100`)*.
+* 📜 **[Elsevier SSRN Preprints](https://ssrn.com)** (`IDs: 7830100, 7833343`) & **[Open Library Author Registry](https://openlibrary.org)** (`OL17081004A`)
 * 🔐 **[AegisVault Pro (v5.0)](https://github.com/gunawardhanadeneth2006-commits/aegisvault-pro):** Zero-trust client-side privacy suite with bilingual OCR, A4 PDF Studio, CSPRNG password generation, and `AES-256-GCM` cryptographic vaults *(CERN DOI: `10.5281/zenodo.25052468`)*.
 * 🧠 **[From Zero to Silicon](https://github.com/gunawardhanadeneth2006-commits/from-zero-to-silicon):** Interactive visual open-source book taking you from basic transistors to modern AI, WebGPU & cybersecurity.
 * 📄 **[Smart Resume Analyzer](https://github.com/gunawardhanadeneth2006-commits/smart-resume-analyzer):** AI/NLP Resume & Job Match Analyzer web application engineered for intelligent ATS scoring and candidate insights.
