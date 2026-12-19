@@ -22,7 +22,7 @@
 ### 🚀 About Me & Engineering Focus
 I am an **AI/ML Engineer**, **Front-End Web & Bioinformatics Software Developer**, and **Technical Author** based in Galle, Sri Lanka 🇱🇰. Preparing to pursue an undergraduate degree in Biomatics, I engineer **Zero-Knowledge, Privacy-First AI & Computational Biology workstations** that execute 100% locally in browser volatile memory (RAM) with **0 bytes** leaked to cloud servers.
 
-* 🎓 **Verified Credentials:** **Harvard University (CS50x)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
+* 🎓 **Verified Credentials:** **Harvard University (CS50x, CS50AI, CS50R, CS50P)**, **SLIIT (AI/ML Engineering)**, and **University of Moratuwa (UoM)**.
 * 🧬 **Flagship Biomatics Workstation:** Creator of **[BioHelix Genesis Studio (v4.5)](https://biohelix-genesis-studio-yn3o.vercel.app)** — a 100% client-side pairwise genomic aligner (Needleman-Wunsch / Smith-Waterman), 64-codon proteomics engine, and `AES-256-GCM` lab vault *(Submitted to JOSS & archived on CERN Zenodo: `10.5281/zenodo.25052386`)*.
 * 🧬 **Computational Biology & Bio-Cryptography:** Creator of **[SynthHelix-Q (v1.0)](https://vercel.app)** & official Python SDK **[`pip install synthhelix-q`](https://pypi.org)** for homopolymer-free DNA digital storage, 3D 5mC epigenetic simulation, and 512-bit SHA3-512 key derivation *(CERN Zenodo DOI: `10.5281/zenodo.25105931`)*.
 * 📜 **Published Research & Peer Review:** Author of **[Elsevier SSRN Preprints](https://ssrn.com)** (`IDs: 7830100, 7833343`) on the Gödel-Landauer Entropic Horizon, and Official Peer Reviewer for **[JOSS](https://orcid.org)** *(ORCID: `0009-0000-5356-0835`)*.
