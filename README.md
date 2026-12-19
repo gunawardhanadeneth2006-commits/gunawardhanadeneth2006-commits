@@ -1,5 +1,5 @@
 # Hi there, I'm A.G. Deneth Mihiranga 👋
-**AI/ML Engineer • Front-End Web & Bioinformatics Software Developer • Technical Author**
+**AI/ML Engineer • Front-End Web & Bioinformatics Software Developer • Computational Biomathematics & Bioinformatics Specialist • Technical Author**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0000--5356--0835-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0009-0000-5356-0835)
 [![BioHelix DOI](https://img.shields.io/badge/BioHelix_DOI-10.5281%2Fzenodo.25052386-007ec6?style=for-the-badge)](https://doi.org/10.5281/zenodo.25052386)
